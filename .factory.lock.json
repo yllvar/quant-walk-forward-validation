@@ -1,0 +1,9 @@
+{
+  "skill": "walk-forward-validation",
+  "version": "0.2.0",
+  "components": {
+    "checklist": "bd7f43550e9775ec",
+    "glossary": "2534c0a7a9b2b3ec"
+  },
+  "source_commit": "none (unversioned clone)"
+}

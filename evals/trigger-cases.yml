@@ -1,0 +1,6 @@
+should:
+  - "Tune this lookback without peeking at the test period"
+  - "Show me in-sample vs out-of-sample degradation walk-forward"
+should_not:
+  - "Just backtest this fixed strategy with costs and hold-out"  # -> honest-backtest
+  - "Is Sharpe 0.8 over 3 years significant?"  # -> is-edge-real
